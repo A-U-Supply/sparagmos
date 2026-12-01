@@ -9662,6 +9662,31 @@
       ],
       "processed_date": "2026-11-29",
       "posted_ts": "1795981298.093649"
+    },
+    {
+      "source_file_ids": [
+        "F097C71L154",
+        "F04BT3UMD7B",
+        "F0BGJV3RFPV"
+      ],
+      "source_dates": [
+        "2025-07-25",
+        "2022-11-17",
+        "2026-07-11"
+      ],
+      "source_users": [
+        "U03TFJBRK2Q",
+        "U03TD4SUDKL",
+        "U03TA650DEZ"
+      ],
+      "recipe": "omo-nocturne",
+      "effects": [
+        "ancient_silver",
+        "crt_vhs",
+        "text_relic"
+      ],
+      "processed_date": "2026-12-01",
+      "posted_ts": "1796085316.353129"
     }
   ]
 }
