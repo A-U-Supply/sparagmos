@@ -9687,6 +9687,28 @@
       ],
       "processed_date": "2026-12-01",
       "posted_ts": "1796085316.353129"
+    },
+    {
+      "source_file_ids": [
+        "F0963E7R81W",
+        "F07SLSF4H0A"
+      ],
+      "source_dates": [
+        "2025-07-11",
+        "2024-10-19"
+      ],
+      "source_users": [
+        "U03TD4SUDKL",
+        "U03TD7FSUAE"
+      ],
+      "recipe": "ghost-overlay",
+      "effects": [
+        "mask_composite",
+        "blend",
+        "jpeg_destroy"
+      ],
+      "processed_date": "2026-12-02",
+      "posted_ts": "1796204515.326139"
     }
   ]
 }
