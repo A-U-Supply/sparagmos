@@ -9709,6 +9709,31 @@
       ],
       "processed_date": "2026-12-02",
       "posted_ts": "1796204515.326139"
+    },
+    {
+      "source_file_ids": [
+        "F0C32BDF35Y",
+        "F0ALLH6ST3K",
+        "F0AMTBMD97B"
+      ],
+      "source_dates": [
+        "2026-09-19",
+        "2026-03-12",
+        "2026-03-18"
+      ],
+      "source_users": [
+        "U03TD4SUDKL",
+        "U03TD4SUDKL",
+        "U03TD4SUDKL"
+      ],
+      "recipe": "ancients-kaleidoscope",
+      "effects": [
+        "ancient_kaleidoscope",
+        "ancient_kaleidoscope",
+        "ancient_stencil"
+      ],
+      "processed_date": "2026-12-03",
+      "posted_ts": "1796306617.687529"
     }
   ]
 }
