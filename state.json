@@ -9734,6 +9734,32 @@
       ],
       "processed_date": "2026-12-03",
       "posted_ts": "1796306617.687529"
+    },
+    {
+      "source_file_ids": [
+        "F08SLTXG726",
+        "F0B3NMEDYUE"
+      ],
+      "source_dates": [
+        "2025-05-15",
+        "2026-05-14"
+      ],
+      "source_users": [
+        "U03TD4SUDKL",
+        "U03TD4SUDKL"
+      ],
+      "recipe": "phantom-limb",
+      "effects": [
+        "spectral",
+        "pca_decompose",
+        "mask_composite",
+        "blend",
+        "spectral",
+        "channel_shift",
+        "jpeg_destroy"
+      ],
+      "processed_date": "2026-12-04",
+      "posted_ts": "1796414583.046709"
     }
   ]
 }
