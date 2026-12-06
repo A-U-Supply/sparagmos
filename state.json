@@ -9782,6 +9782,35 @@
       ],
       "processed_date": "2026-12-05",
       "posted_ts": "1796499642.747969"
+    },
+    {
+      "source_file_ids": [
+        "F04RDL2MF8U",
+        "F0873TD21CY",
+        "F09H536R812"
+      ],
+      "source_dates": [
+        "2023-02-26",
+        "2024-12-25",
+        "2025-09-24"
+      ],
+      "source_users": [
+        "U03TD4SUDKL",
+        "U03TD7FSUAE",
+        "U03TD7FSUAE"
+      ],
+      "recipe": "neural-chimera",
+      "effects": [
+        "deepdream",
+        "deepdream",
+        "deepdream",
+        "fragment",
+        "blend",
+        "style_transfer",
+        "jpeg_destroy"
+      ],
+      "processed_date": "2026-12-06",
+      "posted_ts": "1796585962.753699"
     }
   ]
 }
