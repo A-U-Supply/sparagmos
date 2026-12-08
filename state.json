@@ -9837,6 +9837,29 @@
       ],
       "processed_date": "2026-12-08",
       "posted_ts": "1796691438.039229"
+    },
+    {
+      "source_file_ids": [
+        "F0CFEJSP7UL",
+        "F07V6J3UJS2",
+        "F087BCCP7H7"
+      ],
+      "source_dates": [
+        "2026-11-05",
+        "2024-11-07",
+        "2024-12-31"
+      ],
+      "source_users": [
+        "U03TD7FSUAE",
+        "U03TA650DEZ",
+        "U03TD7FSUAE"
+      ],
+      "recipe": "ancients-cyanotype",
+      "effects": [
+        "ancient_cyanotype"
+      ],
+      "processed_date": "2026-12-08",
+      "posted_ts": "1796769959.363069"
     }
   ]
 }
