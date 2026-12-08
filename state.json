@@ -9811,6 +9811,32 @@
       ],
       "processed_date": "2026-12-06",
       "posted_ts": "1796585962.753699"
+    },
+    {
+      "source_file_ids": [
+        "F04727TUMDZ",
+        "F0APSVARRDX",
+        "F07UJ0FSWTF"
+      ],
+      "source_dates": [
+        "2022-10-18",
+        "2026-03-27",
+        "2024-11-02"
+      ],
+      "source_users": [
+        "U03TD4SUDKL",
+        "U03TD7FSUAE",
+        "U03TD4SUDKL"
+      ],
+      "recipe": "shifted-linescreen",
+      "effects": [
+        "channel_shift",
+        "channel_shift",
+        "ancient_linescreen",
+        "jpeg_destroy"
+      ],
+      "processed_date": "2026-12-08",
+      "posted_ts": "1796691438.039229"
     }
   ]
 }
