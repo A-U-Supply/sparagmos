@@ -9860,6 +9860,31 @@
       ],
       "processed_date": "2026-12-08",
       "posted_ts": "1796769959.363069"
+    },
+    {
+      "source_file_ids": [
+        "F0AT9FEE2RW",
+        "F07FXHZ9GJ2"
+      ],
+      "source_dates": [
+        "2026-04-13",
+        "2024-08-08"
+      ],
+      "source_users": [
+        "U03TD7FSUAE",
+        "U03TD7FSUAE"
+      ],
+      "recipe": "double-exposure",
+      "effects": [
+        "spectral",
+        "sonify",
+        "blend",
+        "blend",
+        "sonify",
+        "jpeg_destroy"
+      ],
+      "processed_date": "2026-12-10",
+      "posted_ts": "1796867698.052279"
     }
   ]
 }
