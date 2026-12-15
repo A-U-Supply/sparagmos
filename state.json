@@ -10005,6 +10005,33 @@
       ],
       "processed_date": "2026-12-14",
       "posted_ts": "1797216690.648439"
+    },
+    {
+      "source_file_ids": [
+        "F0AU7526LUR",
+        "F0BKZH9TX63",
+        "F0AQ0S2AF0Q"
+      ],
+      "source_dates": [
+        "2026-04-18",
+        "2026-07-28",
+        "2026-03-27"
+      ],
+      "source_users": [
+        "U03TFJBRK2Q",
+        "U03TD4SUDKL",
+        "U03TD4SUDKL"
+      ],
+      "recipe": "sorted-mask",
+      "effects": [
+        "pixel_sort",
+        "mask_composite",
+        "collage",
+        "mask_composite",
+        "jpeg_destroy"
+      ],
+      "processed_date": "2026-12-15",
+      "posted_ts": "1797325546.028859"
     }
   ]
 }
