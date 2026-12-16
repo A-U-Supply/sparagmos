@@ -10068,6 +10068,31 @@
       ],
       "processed_date": "2026-12-16",
       "posted_ts": "1797398627.146149"
+    },
+    {
+      "source_file_ids": [
+        "F0CCN4URA5N",
+        "F0CSDJGK351",
+        "F0BKRN0TY14"
+      ],
+      "source_dates": [
+        "2026-10-24",
+        "2026-12-14",
+        "2026-07-25"
+      ],
+      "source_users": [
+        "U03TA650DEZ",
+        "U03TD7FSUAE",
+        "U03TD7FSUAE"
+      ],
+      "recipe": "ancients-lathe",
+      "effects": [
+        "ancient_lathe",
+        "ancient_lathe",
+        "ancient_stencil"
+      ],
+      "processed_date": "2026-12-16",
+      "posted_ts": "1797453201.653449"
     }
   ]
 }
