@@ -10032,6 +10032,42 @@
       ],
       "processed_date": "2026-12-15",
       "posted_ts": "1797325546.028859"
+    },
+    {
+      "source_file_ids": [
+        "F091QBQHXPX",
+        "F0955K1HG23",
+        "F080ZB5NS1G",
+        "F0C7W888G31"
+      ],
+      "source_dates": [
+        "2025-06-17",
+        "2025-07-13",
+        "2024-11-15",
+        "2026-10-11"
+      ],
+      "source_users": [
+        "U03TD7FSUAE",
+        "U03TD7FSUAE",
+        "U03TD4SUDKL",
+        "U03TD4SUDKL"
+      ],
+      "recipe": "photogram",
+      "effects": [
+        "pca_decompose",
+        "spectral",
+        "pca_decompose",
+        "dither",
+        "mask_composite",
+        "pca_decompose",
+        "mask_composite",
+        "mask_composite",
+        "mask_composite",
+        "byte_corrupt",
+        "jpeg_destroy"
+      ],
+      "processed_date": "2026-12-16",
+      "posted_ts": "1797398627.146149"
     }
   ]
 }
