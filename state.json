@@ -10146,6 +10146,38 @@
       ],
       "processed_date": "2026-12-18",
       "posted_ts": "1797613375.799159"
+    },
+    {
+      "source_file_ids": [
+        "F07UY7B5BNF",
+        "F0ASPBK6LU9",
+        "F0AQKE5PU9K",
+        "F0A5Q478FD5",
+        "F0C0N296MK9"
+      ],
+      "source_dates": [
+        "2024-11-05",
+        "2026-04-11",
+        "2026-04-03",
+        "2025-12-30",
+        "2026-09-11"
+      ],
+      "source_users": [
+        "U03TD7FSUAE",
+        "U03TFJBRK2Q",
+        "U03TD7FSUAE",
+        "U03TD4SUDKL",
+        "U03TFJBRK2Q"
+      ],
+      "recipe": "triple-stencil-cascade",
+      "effects": [
+        "ancient_stencil",
+        "ancient_halftone",
+        "ancient_displacement",
+        "jpeg_destroy"
+      ],
+      "processed_date": "2026-12-19",
+      "posted_ts": "1797696829.574769"
     }
   ]
 }
