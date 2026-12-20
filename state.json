@@ -10178,6 +10178,34 @@
       ],
       "processed_date": "2026-12-19",
       "posted_ts": "1797696829.574769"
+    },
+    {
+      "source_file_ids": [
+        "F09GBLW6KJ5",
+        "F0CBKSV8V7W",
+        "F04TS55LVEG",
+        "F0ALAF14YRF"
+      ],
+      "source_dates": [
+        "2025-09-18",
+        "2026-10-22",
+        "2023-03-13",
+        "2026-03-11"
+      ],
+      "source_users": [
+        "U03TD7FSUAE",
+        "U03TD4SUDKL",
+        "U03TA650DEZ",
+        "U03TD7FSUAE"
+      ],
+      "recipe": "stencil-into-displacement",
+      "effects": [
+        "ancient_stencil",
+        "ancient_displacement",
+        "jpeg_destroy"
+      ],
+      "processed_date": "2026-12-20",
+      "posted_ts": "1797784218.917449"
     }
   ]
 }
