@@ -10206,6 +10206,32 @@
       ],
       "processed_date": "2026-12-20",
       "posted_ts": "1797784218.917449"
+    },
+    {
+      "source_file_ids": [
+        "F0AE40KR1UG",
+        "F086ABALM7Z"
+      ],
+      "source_dates": [
+        "2026-02-05",
+        "2024-12-28"
+      ],
+      "source_users": [
+        "U03TD7FSUAE",
+        "U03TD4SUDKL"
+      ],
+      "recipe": "feedback-loop",
+      "effects": [
+        "blend",
+        "imagemagick",
+        "channel_shift",
+        "fragment",
+        "blend",
+        "channel_shift",
+        "jpeg_destroy"
+      ],
+      "processed_date": "2026-12-21",
+      "posted_ts": "1797885247.404579"
     }
   ]
 }
