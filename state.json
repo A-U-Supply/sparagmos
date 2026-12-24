@@ -10304,6 +10304,42 @@
       ],
       "processed_date": "2026-12-23",
       "posted_ts": "1798050212.053669"
+    },
+    {
+      "source_file_ids": [
+        "F0A2C8JQ3U2",
+        "F08SNDKQANQ",
+        "F0AS9JL6ARG",
+        "F0AP184Q8H1"
+      ],
+      "source_dates": [
+        "2025-12-09",
+        "2025-05-15",
+        "2026-04-11",
+        "2026-03-27"
+      ],
+      "source_users": [
+        "U03TD4SUDKL",
+        "U03TD4SUDKL",
+        "U03TD7FSUAE",
+        "U03TFJBRK2Q"
+      ],
+      "recipe": "silhouette-collage",
+      "effects": [
+        "pca_decompose",
+        "channel_shift",
+        "crt_vhs",
+        "pixel_sort",
+        "mask_composite",
+        "collage",
+        "mask_composite",
+        "mask_composite",
+        "sonify",
+        "channel_shift",
+        "spectral"
+      ],
+      "processed_date": "2026-12-24",
+      "posted_ts": "1798135392.818889"
     }
   ]
 }
