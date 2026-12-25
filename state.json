@@ -10340,6 +10340,41 @@
       ],
       "processed_date": "2026-12-24",
       "posted_ts": "1798135392.818889"
+    },
+    {
+      "source_file_ids": [
+        "F05K7D8S74M",
+        "F0CPFA4338F",
+        "F08D9MAK4P7",
+        "F080ZB5NS1G"
+      ],
+      "source_dates": [
+        "2023-07-28",
+        "2026-12-06",
+        "2025-02-14",
+        "2024-11-15"
+      ],
+      "source_users": [
+        "U03TD4SUDKL",
+        "U03TD4SUDKL",
+        "U03TA650DEZ",
+        "U03TD4SUDKL"
+      ],
+      "recipe": "negative-space",
+      "effects": [
+        "dither",
+        "spectral",
+        "dither",
+        "channel_shift",
+        "mask_composite",
+        "mask_composite",
+        "blend",
+        "mask_composite",
+        "pixel_sort",
+        "jpeg_destroy"
+      ],
+      "processed_date": "2026-12-25",
+      "posted_ts": "1798221747.675589"
     }
   ]
 }
