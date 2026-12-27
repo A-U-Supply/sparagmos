@@ -10404,6 +10404,46 @@
       ],
       "processed_date": "2026-12-26",
       "posted_ts": "1798304790.596639"
+    },
+    {
+      "source_file_ids": [
+        "F06B38PR4TD",
+        "F05K7BUSWDT",
+        "F0ASFVAQECT",
+        "F08EQ6P4V2Q",
+        "F0BFM5C8B2B"
+      ],
+      "source_dates": [
+        "2023-12-20",
+        "2023-07-28",
+        "2026-04-14",
+        "2025-02-23",
+        "2026-07-08"
+      ],
+      "source_users": [
+        "U03TFJBRK2Q",
+        "U03TD4SUDKL",
+        "U03TD4SUDKL",
+        "U03TD4SUDKL",
+        "U03TD4SUDKL"
+      ],
+      "recipe": "recursive-stencil",
+      "effects": [
+        "pca_decompose",
+        "pca_decompose",
+        "pca_decompose",
+        "pca_decompose",
+        "pca_decompose",
+        "mask_composite",
+        "mask_composite",
+        "mask_composite",
+        "mask_composite",
+        "collage",
+        "pixel_sort",
+        "byte_corrupt"
+      ],
+      "processed_date": "2026-12-27",
+      "posted_ts": "1798393115.774089"
     }
   ]
 }
