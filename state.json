@@ -10499,6 +10499,42 @@
       ],
       "processed_date": "2026-12-29",
       "posted_ts": "1798572087.863289"
+    },
+    {
+      "source_file_ids": [
+        "F07U657KMU7",
+        "F0CUSG79M3P",
+        "F0B6AQSTFGE",
+        "F0CF5JUK5D3"
+      ],
+      "source_dates": [
+        "2024-11-02",
+        "2026-12-22",
+        "2026-05-27",
+        "2026-11-05"
+      ],
+      "source_users": [
+        "U03TD4SUDKL",
+        "U03TD4SUDKL",
+        "U03TD7FSUAE",
+        "U03TD7FSUAE"
+      ],
+      "recipe": "luminance-layers",
+      "effects": [
+        "pca_decompose",
+        "channel_shift",
+        "dither",
+        "crt_vhs",
+        "mask_composite",
+        "mask_composite",
+        "mask_composite",
+        "collage",
+        "mask_composite",
+        "seam_carve",
+        "jpeg_destroy"
+      ],
+      "processed_date": "2026-12-30",
+      "posted_ts": "1798663590.466929"
     }
   ]
 }
