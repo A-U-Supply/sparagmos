@@ -10535,6 +10535,37 @@
       ],
       "processed_date": "2026-12-30",
       "posted_ts": "1798663590.466929"
+    },
+    {
+      "source_file_ids": [
+        "F08BA37UXTM",
+        "F093REQDQP9",
+        "F0BB58TJTQ9",
+        "F0C9DS4U1GT"
+      ],
+      "source_dates": [
+        "2025-02-01",
+        "2025-07-02",
+        "2026-06-17",
+        "2026-10-15"
+      ],
+      "source_users": [
+        "U03TD7FSUAE",
+        "U03TD7FSUAE",
+        "U03TFJBRK2Q",
+        "U03TD7FSUAE"
+      ],
+      "recipe": "kaleidoscope-cyanotype-pca",
+      "effects": [
+        "ancient_kaleidoscope",
+        "pca_decompose",
+        "ancient_kaleidoscope",
+        "pca_decompose",
+        "ancient_cyanotype",
+        "mask_composite"
+      ],
+      "processed_date": "2026-12-31",
+      "posted_ts": "1798744444.805599"
     }
   ]
 }
